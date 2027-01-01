@@ -21,7 +21,7 @@ Visit http://localhost:8000.
 - `assets/css/styles.css` — responsive styles
 - `assets/js/main.js` — mobile navigation and reveal interactions
 - `assets/images/` — profile photo and favicon
-- `assets/cv/` — downloadable CV
+- `assets/cv/cv.html` — print-ready CV page (use Print / Save as PDF)
 
 ## Update personal links/assets
 Search the HTML for LinkedIn, GitHub, email and CV links. Replace only with the correct current public URLs/files. The profile photo and CV included here came from the supplied portfolio materials.
