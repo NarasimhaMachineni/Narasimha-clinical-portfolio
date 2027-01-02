@@ -20,7 +20,7 @@ Visit http://localhost:8000.
 - `case-studies/` — three project case studies
 - `assets/css/styles.css` — responsive styles
 - `assets/js/main.js` — mobile navigation and reveal interactions
-- `assets/images/` — supplied profile photo and favicon
+- `assets/images/` — optimized supplied portrait (`profile-photo.jpg`) and favicon
 - `assets/cv/Lakshmi_Narasimha_Machineni_CV.pdf` — downloadable PDF CV
 - `assets/cv/cv.html` — browser-friendly print-ready CV
 
