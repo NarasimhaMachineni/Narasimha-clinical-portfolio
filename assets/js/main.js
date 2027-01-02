@@ -43,3 +43,11 @@ if ("IntersectionObserver" in window) {
 
 const year = document.querySelector("#year");
 if (year) year.textContent = new Date().getFullYear();
+// Keep the hero portrait graceful if the remote profile image is unavailable.
+const profilePhoto = document.querySelector(".profile-photo");
+const photoFallback = document.querySelector(".photo-fallback");
+if (profilePhoto && photoFallback) {
+  const showFallback = () => { profilePhoto.hidden = true; photoFallback.classList.add("is-visible"); };
+  profilePhoto.addEventListener("error", showFallback, { once: true });
+  if (profilePhoto.complete && profilePhoto.naturalWidth === 0) showFallback();
+}
