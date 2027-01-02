@@ -23,7 +23,6 @@ Visit http://localhost:8000.
 - `assets/images/` — supplied profile photo and favicon
 - `assets/cv/Lakshmi_Narasimha_Machineni_CV.pdf` — downloadable PDF CV
 - `assets/cv/cv.html` — browser-friendly print-ready CV
-- `assets/cv/cv.html` — browser-friendly print-ready CV
 
 ## Update personal links/assets
 Search the HTML for LinkedIn, GitHub, email and CV links. Replace only with the correct current public URLs/files. The profile photo is the portrait supplied for this portfolio. The PDF CV is a compact, selectable-text version of the CV content provided in this conversation.
