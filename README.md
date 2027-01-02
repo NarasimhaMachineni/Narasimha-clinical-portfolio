@@ -21,7 +21,8 @@ Visit http://localhost:8000.
 - `assets/css/styles.css` — responsive styles
 - `assets/js/main.js` — mobile navigation and reveal interactions
 - `assets/images/` — supplied profile photo and favicon
-- `assets/cv/Lakshmi_Narasimha_Machineni_CV.pdf` — downloadable one-page CV
+- `assets/cv/Lakshmi_Narasimha_Machineni_CV.pdf` — downloadable PDF CV
+- `assets/cv/cv.html` — browser-friendly print-ready CV
 - `assets/cv/cv.html` — browser-friendly print-ready CV
 
 ## Update personal links/assets
